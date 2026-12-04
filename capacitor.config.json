@@ -1,0 +1,7 @@
+{
+  "appId": "com.pedalpower.asasdepedal",
+  "appName": "Asas de Pedal",
+  "webDir": "www",
+  "backgroundColor": "#1b1410",
+  "android": { "allowMixedContent": false }
+}
